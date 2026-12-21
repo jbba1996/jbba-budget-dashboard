@@ -135,7 +135,7 @@
     }
   </style>
 </head>
-<body class="">
+<body>
 <div class="wrap" id="dashboard">
   <div class="topbar">
     <div>
@@ -161,7 +161,7 @@
 
   <div class="filters" data-html2canvas-ignore="true">
     <label for="monthSelect">조회 기준월</label>
-    <select id="monthSelect"><option value="2026-10">2026-10</option></select>
+    <select id="monthSelect"><option value="2026-11">2026-11</option></select>
     <label for="sortSelect">정렬</label>
     <select id="sortSelect">
       <option value="orgOrder">직제순</option>
@@ -173,10 +173,10 @@
   </div>
 
   <div class="metrics">
-    <div class="metric"><div class="label">총 예산</div><div class="value" id="totalBudget">366.3억원</div><div class="detail">선택 기준월 팀 합계</div></div>
-    <div class="metric"><div class="label">누적 집행액</div><div class="value" id="totalSpent">277.5억원</div><div class="detail">선택 기준월 누적액</div></div>
-    <div class="metric"><div class="label">전체 집행률</div><div class="value" id="overallRate">75.7%</div><div class="detail" id="rateGuide">연간 예산 대비 75.7% 집행</div></div>
-    <div class="metric"><div class="label">집행 필요 잔액</div><div class="value" id="totalRemain">88.8억원</div><div class="detail">예산액 - 누적 집행액</div></div>
+    <div class="metric"><div class="label">총 예산</div><div class="value" id="totalBudget">375.8억원</div><div class="detail">선택 기준월 팀 합계</div></div>
+    <div class="metric"><div class="label">누적 집행액</div><div class="value" id="totalSpent">304.4억원</div><div class="detail">선택 기준월 누적액</div></div>
+    <div class="metric"><div class="label">전체 집행률</div><div class="value" id="overallRate">81.0%</div><div class="detail" id="rateGuide">연간 예산 대비 81.0% 집행</div></div>
+    <div class="metric"><div class="label">집행 필요 잔액</div><div class="value" id="totalRemain">71.4억원</div><div class="detail">예산액 - 누적 집행액</div></div>
   </div>
 
   <div class="grid primary-charts">
@@ -185,64 +185,64 @@
       <div class="desc" id="mainStatusGuide">각 막대의 전체 길이는 해당 팀 예산액(100%)이며 진한 부분은 집행률입니다. 팀 막대를 클릭하면 사업별 현황이 팝업으로 열립니다. · 우수 92% 이상 · 보통 75% 이상 92% 미만 · 관심 75% 미만</div>
       <div class="chartbox tall" id="amountChartBox" style="height: auto;"><div class="native-chart"><button type="button" class="native-row clickable" data-index="0">
       <span class="native-name">미래전략</span>
-      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:73.56088880369649%"></span></span>
-      <span class="native-label"><b>73.6%</b> <span class="badge bad">관심</span><small>(4.3억원 / 5.9억원)</small></span>
+      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:73.72254844387984%"></span></span>
+      <span class="native-label"><b>73.7%</b> <span class="badge bad">관심</span><small>(5.1억원 / 6.9억원)</small></span>
     </button><button type="button" class="native-row clickable" data-index="1">
       <span class="native-name">스타트업이노베이션</span>
-      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:65.96144920744315%"></span></span>
-      <span class="native-label"><b>66.0%</b> <span class="badge bad">관심</span><small>(9.6억원 / 14.5억원)</small></span>
+      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:90.27190544452101%"></span></span>
+      <span class="native-label"><b>90.3%</b> <span class="badge warn">보통</span><small>(13.1억원 / 14.5억원)</small></span>
     </button><button type="button" class="native-row clickable" data-index="2">
       <span class="native-name">기업성장</span>
-      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:93.4817176699029%"></span></span>
-      <span class="native-label"><b>93.5%</b> <span class="badge good">우수</span><small>(67.4억원 / 72.1억원)</small></span>
+      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:94.30431447988904%"></span></span>
+      <span class="native-label"><b>94.3%</b> <span class="badge good">우수</span><small>(68억원 / 72.1억원)</small></span>
     </button><button type="button" class="native-row clickable" data-index="3">
       <span class="native-name">자금지원</span>
-      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:70.9641551724138%"></span></span>
-      <span class="native-label"><b>71.0%</b> <span class="badge bad">관심</span><small>(2.1억원 / 2.9억원)</small></span>
+      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:77.97561724137931%"></span></span>
+      <span class="native-label"><b>78.0%</b> <span class="badge warn">보통</span><small>(2.3억원 / 2.9억원)</small></span>
     </button><button type="button" class="native-row clickable" data-index="4">
       <span class="native-name">현장지원</span>
-      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:77.19544615384616%"></span></span>
-      <span class="native-label"><b>77.2%</b> <span class="badge warn">보통</span><small>(2억원 / 2.6억원)</small></span>
+      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:85.380005%"></span></span>
+      <span class="native-label"><b>85.4%</b> <span class="badge warn">보통</span><small>(2.2억원 / 2.6억원)</small></span>
     </button><button type="button" class="native-row clickable" data-index="5">
       <span class="native-name">수출전략</span>
-      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:71.9086823261799%"></span></span>
-      <span class="native-label"><b>71.9%</b> <span class="badge bad">관심</span><small>(20.8억원 / 29억원)</small></span>
+      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:79.13373950999225%"></span></span>
+      <span class="native-label"><b>79.1%</b> <span class="badge warn">보통</span><small>(23.7억원 / 30억원)</small></span>
     </button><button type="button" class="native-row clickable" data-index="6">
       <span class="native-name">마케팅</span>
-      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:65.77250236664185%"></span></span>
-      <span class="native-label"><b>65.8%</b> <span class="badge bad">관심</span><small>(14.7억원 / 22.4억원)</small></span>
+      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:77.68566803119509%"></span></span>
+      <span class="native-label"><b>77.7%</b> <span class="badge warn">보통</span><small>(17.4억원 / 22.4억원)</small></span>
     </button><button type="button" class="native-row clickable" data-index="7">
       <span class="native-name">수출지원</span>
-      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:85.38443887697468%"></span></span>
-      <span class="native-label"><b>85.4%</b> <span class="badge warn">보통</span><small>(19억원 / 22.2억원)</small></span>
+      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:90.8240131817504%"></span></span>
+      <span class="native-label"><b>90.8%</b> <span class="badge warn">보통</span><small>(20.2억원 / 22.2억원)</small></span>
     </button><button type="button" class="native-row clickable" data-index="8">
       <span class="native-name">일자리취업</span>
-      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:60.2598812835064%"></span></span>
-      <span class="native-label"><b>60.3%</b> <span class="badge bad">관심</span><small>(21.7억원 / 36.1억원)</small></span>
+      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:67.80261733550871%"></span></span>
+      <span class="native-label"><b>67.8%</b> <span class="badge bad">관심</span><small>(24.4억원 / 36.1억원)</small></span>
     </button><button type="button" class="native-row clickable" data-index="9">
       <span class="native-name">소상공인지원</span>
-      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:76.22334632387967%"></span></span>
-      <span class="native-label"><b>76.2%</b> <span class="badge warn">보통</span><small>(27.4억원 / 35.9억원)</small></span>
+      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:68.53828136845331%"></span></span>
+      <span class="native-label"><b>68.5%</b> <span class="badge bad">관심</span><small>(29.7억원 / 43.4억원)</small></span>
     </button><button type="button" class="native-row clickable" data-index="10">
       <span class="native-name">소상공인육성</span>
-      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:77.51801167083727%"></span></span>
-      <span class="native-label"><b>77.5%</b> <span class="badge warn">보통</span><small>(10.1억원 / 13억원)</small></span>
+      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:85.53488764086003%"></span></span>
+      <span class="native-label"><b>85.5%</b> <span class="badge warn">보통</span><small>(11.1억원 / 13억원)</small></span>
     </button><button type="button" class="native-row clickable" data-index="11">
       <span class="native-name">공동체정책</span>
-      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:52.92931179258235%"></span></span>
-      <span class="native-label"><b>52.9%</b> <span class="badge bad">관심</span><small>(25.8억원 / 48.7억원)</small></span>
+      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:67.16163073737037%"></span></span>
+      <span class="native-label"><b>67.2%</b> <span class="badge bad">관심</span><small>(32.7억원 / 48.7억원)</small></span>
     </button><button type="button" class="native-row clickable" data-index="12">
       <span class="native-name">사회적경제육성</span>
-      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:75.50650386178862%"></span></span>
-      <span class="native-label"><b>75.5%</b> <span class="badge warn">보통</span><small>(3.7억원 / 4.9억원)</small></span>
+      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:84.08885955284553%"></span></span>
+      <span class="native-label"><b>84.1%</b> <span class="badge warn">보통</span><small>(4.1억원 / 4.9억원)</small></span>
     </button><button type="button" class="native-row clickable" data-index="13">
       <span class="native-name">인력양성</span>
-      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:51.31135327455919%"></span></span>
-      <span class="native-label"><b>51.3%</b> <span class="badge bad">관심</span><small>(4.1억원 / 7.9억원)</small></span>
+      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:65.38988350125945%"></span></span>
+      <span class="native-label"><b>65.4%</b> <span class="badge bad">관심</span><small>(5.2억원 / 7.9억원)</small></span>
     </button><button type="button" class="native-row clickable" data-index="14">
       <span class="native-name">일자리창출</span>
-      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:92.99501504461507%"></span></span>
-      <span class="native-label"><b>93.0%</b> <span class="badge good">우수</span><small>(44.8억원 / 48.2억원)</small></span>
+      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:93.57616652832537%"></span></span>
+      <span class="native-label"><b>93.6%</b> <span class="badge good">우수</span><small>(45.1억원 / 48.2억원)</small></span>
     </button></div></div>
     </section>
   </div>
@@ -277,132 +277,132 @@
           <input id="detailRateMax" type="number" min="0" step="0.1" placeholder="최대">
         </div>
       </div>
-      <div class="detail-count" id="detailCount">100개 세부사업</div>
+      <div class="detail-count" id="detailCount">101개 세부사업</div>
     </div>
     <div class="detail-table-wrap">
       <table class="detail-table">
         <thead>
           <tr><th>팀명</th><th>세부사업명·상태</th><th>예산액</th><th>누적 집행액</th><th>잔액</th><th>집행률</th></tr>
         </thead>
-        <tbody id="detailTableBody"><tr data-team="미래전략" data-business="2025년 전북대rise바이오전자약물전달시스템개발_이월" data-rate="99.80098915237431">
+        <tbody id="detailTableBody"><tr data-team="미래전략" data-business="2026년 제3회전북포럼운영" data-rate="100">
+      <td class="team-cell">미래전략</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 제3회전북포럼운영</span><span class="badge good">우수</span></div></td>
+      <td>200,000,000원</td>
+      <td>200,000,000원</td>
+      <td>0원</td>
+      <td>100.0%</td>
+    </tr><tr data-team="미래전략" data-business="2025년 전북대rise바이오전자약물전달시스템개발_이월" data-rate="99.80098915237431">
       <td class="team-cell">미래전략</td>
       <td class="business-cell"><div class="business-with-status"><span>2025년 전북대RISE바이오전자약물전달시스템개발_이월</span><span class="badge good">우수</span></div></td>
       <td>8,471,900원</td>
       <td>8,455,040원</td>
       <td>16,860원</td>
       <td>99.8%</td>
-    </tr><tr data-team="미래전략" data-business="2026년 제7회지니포럼운영" data-rate="98.45924000000001">
+    </tr><tr data-team="미래전략" data-business="2026년 제7회지니포럼운영" data-rate="70.93894285714286">
       <td class="team-cell">미래전략</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 제7회지니포럼운영</span><span class="badge good">우수</span></div></td>
-      <td>250,000,000원</td>
-      <td>246,148,100원</td>
-      <td>3,851,900원</td>
-      <td>98.5%</td>
-    </tr><tr data-team="미래전략" data-business="2026년 제3회전북포럼운영" data-rate="76.29995000000001">
-      <td class="team-cell">미래전략</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 제3회전북포럼운영</span><span class="badge warn">보통</span></div></td>
-      <td>200,000,000원</td>
-      <td>152,599,900원</td>
-      <td>47,400,100원</td>
-      <td>76.3%</td>
-    </tr><tr data-team="미래전략" data-business="2026년 전북에너지생태계활성화지원사업" data-rate="25.68212">
+      <td class="business-cell"><div class="business-with-status"><span>2026년 제7회지니포럼운영</span><span class="badge bad">관심</span></div></td>
+      <td>350,000,000원</td>
+      <td>248,286,300원</td>
+      <td>101,713,700원</td>
+      <td>70.9%</td>
+    </tr><tr data-team="미래전략" data-business="2026년 전북에너지생태계활성화지원사업" data-rate="46.677220000000005">
       <td class="team-cell">미래전략</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 전북에너지생태계활성화지원사업</span><span class="badge bad">관심</span></div></td>
       <td>100,000,000원</td>
-      <td>25,682,120원</td>
-      <td>74,317,880원</td>
-      <td>25.7%</td>
-    </tr><tr data-team="미래전략" data-business="2026년 전북대rise바이오전자약물전달시스템개발사업" data-rate="0">
+      <td>46,677,220원</td>
+      <td>53,322,780원</td>
+      <td>46.7%</td>
+    </tr><tr data-team="미래전략" data-business="2026년 전북대rise바이오전자약물전달시스템개발사업" data-rate="13.801566666666668">
       <td class="team-cell">미래전략</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 전북대RISE바이오전자약물전달시스템개발사업</span><span class="badge bad">관심</span></div></td>
       <td>30,000,000원</td>
-      <td>0원</td>
-      <td>30,000,000원</td>
-      <td>0.0%</td>
-    </tr><tr data-team="스타트업이노베이션" data-business="2026년 j-biovalley공간조성" data-rate="86.25698">
+      <td>4,140,470원</td>
+      <td>25,859,530원</td>
+      <td>13.8%</td>
+    </tr><tr data-team="스타트업이노베이션" data-business="2026년 k-바이오헬스지역센터지원사업(도비)" data-rate="92.952252991453">
       <td class="team-cell">스타트업이노베이션</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 J-BioValley공간조성</span><span class="badge warn">보통</span></div></td>
-      <td>50,000,000원</td>
-      <td>43,128,490원</td>
-      <td>6,871,510원</td>
-      <td>86.3%</td>
-    </tr><tr data-team="스타트업이노베이션" data-business="2026년 k-바이오헬스지역센터지원사업(국비)" data-rate="84.52884142857144">
+      <td class="business-cell"><div class="business-with-status"><span>2026년 K-바이오헬스지역센터지원사업(도비)</span><span class="badge good">우수</span></div></td>
+      <td>351,000,000원</td>
+      <td>326,262,408원</td>
+      <td>24,737,592원</td>
+      <td>93.0%</td>
+    </tr><tr data-team="스타트업이노베이션" data-business="2026년 전북시제품제작지원사업" data-rate="92.044395">
+      <td class="team-cell">스타트업이노베이션</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 전북시제품제작지원사업</span><span class="badge good">우수</span></div></td>
+      <td>200,000,000원</td>
+      <td>184,088,790원</td>
+      <td>15,911,210원</td>
+      <td>92.0%</td>
+    </tr><tr data-team="스타트업이노베이션" data-business="2026년 k-바이오헬스지역센터지원사업(국비)" data-rate="91.70195571428572">
       <td class="team-cell">스타트업이노베이션</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 K-바이오헬스지역센터지원사업(국비)</span><span class="badge warn">보통</span></div></td>
       <td>700,000,000원</td>
-      <td>591,701,890원</td>
-      <td>108,298,110원</td>
-      <td>84.5%</td>
-    </tr><tr data-team="스타트업이노베이션" data-business="2026년 k-바이오헬스지역센터지원사업(도비)" data-rate="61.95340398860398">
+      <td>641,913,690원</td>
+      <td>58,086,310원</td>
+      <td>91.7%</td>
+    </tr><tr data-team="스타트업이노베이션" data-business="2026년 j-biovalley공간조성" data-rate="88.89399999999999">
       <td class="team-cell">스타트업이노베이션</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 K-바이오헬스지역센터지원사업(도비)</span><span class="badge bad">관심</span></div></td>
-      <td>351,000,000원</td>
-      <td>217,456,448원</td>
-      <td>133,543,552원</td>
-      <td>62.0%</td>
-    </tr><tr data-team="스타트업이노베이션" data-business="2026년 전북시제품제작지원사업" data-rate="38.455574999999996">
+      <td class="business-cell"><div class="business-with-status"><span>2026년 J-BioValley공간조성</span><span class="badge warn">보통</span></div></td>
+      <td>50,000,000원</td>
+      <td>44,447,000원</td>
+      <td>5,553,000원</td>
+      <td>88.9%</td>
+    </tr><tr data-team="스타트업이노베이션" data-business="2026년 k-바이오헬스연계협력지원사업" data-rate="75.42230666666667">
       <td class="team-cell">스타트업이노베이션</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 전북시제품제작지원사업</span><span class="badge bad">관심</span></div></td>
-      <td>200,000,000원</td>
-      <td>76,911,150원</td>
-      <td>123,088,850원</td>
-      <td>38.5%</td>
-    </tr><tr data-team="스타트업이노베이션" data-business="2026년 k-바이오헬스연계협력지원사업" data-rate="18.601766666666666">
-      <td class="team-cell">스타트업이노베이션</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 K-바이오헬스연계협력지원사업</span><span class="badge bad">관심</span></div></td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 K-바이오헬스연계협력지원사업</span><span class="badge warn">보통</span></div></td>
       <td>150,000,000원</td>
-      <td>27,902,650원</td>
-      <td>122,097,350원</td>
-      <td>18.6%</td>
-    </tr><tr data-team="기업성장" data-business="2026년 농공단지입주기업경영활성화" data-rate="97.966475">
+      <td>113,133,460원</td>
+      <td>36,866,540원</td>
+      <td>75.4%</td>
+    </tr><tr data-team="기업성장" data-business="2026년 고창군기업esg경영지원구축사업" data-rate="98.399">
+      <td class="team-cell">기업성장</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 고창군기업ESG경영지원구축사업</span><span class="badge good">우수</span></div></td>
+      <td>10,000,000원</td>
+      <td>9,839,900원</td>
+      <td>160,100원</td>
+      <td>98.4%</td>
+    </tr><tr data-team="기업성장" data-business="2026년 농공단지입주기업경영활성화" data-rate="98.071575">
       <td class="team-cell">기업성장</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 농공단지입주기업경영활성화</span><span class="badge good">우수</span></div></td>
       <td>400,000,000원</td>
-      <td>391,865,900원</td>
-      <td>8,134,100원</td>
-      <td>98.0%</td>
-    </tr><tr data-team="기업성장" data-business="2026년 전북특별자치도도약기업육성사업" data-rate="94.375141">
+      <td>392,286,300원</td>
+      <td>7,713,700원</td>
+      <td>98.1%</td>
+    </tr><tr data-team="기업성장" data-business="2026년 전북특별자치도도약기업육성사업" data-rate="94.77578100000001">
       <td class="team-cell">기업성장</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 전북특별자치도도약기업육성사업</span><span class="badge good">우수</span></div></td>
       <td>1,700,000,000원</td>
-      <td>1,604,377,397원</td>
-      <td>95,622,603원</td>
-      <td>94.4%</td>
-    </tr><tr data-team="기업성장" data-business="2026년 전북특별자치도돋움기업육성사업" data-rate="93.25889518518518">
+      <td>1,611,188,277원</td>
+      <td>88,811,723원</td>
+      <td>94.8%</td>
+    </tr><tr data-team="기업성장" data-business="2026년 전북특별자치도돋움기업육성사업" data-rate="94.13296259259259">
       <td class="team-cell">기업성장</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 전북특별자치도돋움기업육성사업</span><span class="badge good">우수</span></div></td>
       <td>2,700,000,000원</td>
-      <td>2,517,990,170원</td>
-      <td>182,009,830원</td>
-      <td>93.3%</td>
-    </tr><tr data-team="기업성장" data-business="2026년 소기업혁신역량강화사업" data-rate="92.64410320833333">
+      <td>2,541,589,990원</td>
+      <td>158,410,010원</td>
+      <td>94.1%</td>
+    </tr><tr data-team="기업성장" data-business="2026년 소기업혁신역량강화사업" data-rate="93.51819195833333">
       <td class="team-cell">기업성장</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 소기업혁신역량강화사업</span><span class="badge good">우수</span></div></td>
       <td>2,400,000,000원</td>
-      <td>2,223,458,477원</td>
-      <td>176,541,523원</td>
-      <td>92.6%</td>
-    </tr><tr data-team="기업성장" data-business="2026년 고창군기업esg경영지원구축사업" data-rate="23.399">
-      <td class="team-cell">기업성장</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 고창군기업ESG경영지원구축사업</span><span class="badge bad">관심</span></div></td>
-      <td>10,000,000원</td>
-      <td>2,339,900원</td>
-      <td>7,660,100원</td>
-      <td>23.4%</td>
-    </tr><tr data-team="자금지원" data-business="2026년 전북특별자치도중소기업육성자금운영" data-rate="70.9641551724138">
+      <td>2,244,436,607원</td>
+      <td>155,563,393원</td>
+      <td>93.5%</td>
+    </tr><tr data-team="자금지원" data-business="2026년 전북특별자치도중소기업육성자금운영" data-rate="77.97561724137931">
       <td class="team-cell">자금지원</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 전북특별자치도중소기업육성자금운영</span><span class="badge bad">관심</span></div></td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 전북특별자치도중소기업육성자금운영</span><span class="badge warn">보통</span></div></td>
       <td>290,000,000원</td>
-      <td>205,796,050원</td>
-      <td>84,203,950원</td>
-      <td>71.0%</td>
-    </tr><tr data-team="현장지원" data-business="2026년 전북특별자치도중소기업종합지원시스템운영" data-rate="82.6124">
+      <td>226,129,290원</td>
+      <td>63,870,710원</td>
+      <td>78.0%</td>
+    </tr><tr data-team="현장지원" data-business="2026년 전북특별자치도중소기업종합지원시스템운영" data-rate="91.47900541666667">
       <td class="team-cell">현장지원</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 전북특별자치도중소기업종합지원시스템운영</span><span class="badge warn">보통</span></div></td>
       <td>240,000,000원</td>
-      <td>198,269,760원</td>
-      <td>41,730,240원</td>
-      <td>82.6%</td>
+      <td>219,549,613원</td>
+      <td>20,450,387원</td>
+      <td>91.5%</td>
     </tr><tr data-team="현장지원" data-business="2026년 중견기업네트워크구축지원" data-rate="12.192">
       <td class="team-cell">현장지원</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 중견기업네트워크구축지원</span><span class="badge bad">관심</span></div></td>
@@ -417,20 +417,34 @@
       <td>60,899,991원</td>
       <td>9원</td>
       <td>100.0%</td>
-    </tr><tr data-team="수출전략" data-business="2026년 해외사무소운영" data-rate="98.24439412745424">
+    </tr><tr data-team="수출전략" data-business="2026년 해외사무소운영" data-rate="99.88595623445943">
       <td class="team-cell">수출전략</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 해외사무소운영</span><span class="badge good">우수</span></div></td>
       <td>488,238,000원</td>
-      <td>479,666,465원</td>
-      <td>8,571,535원</td>
-      <td>98.2%</td>
-    </tr><tr data-team="수출전략" data-business="2026년 전북특별자치도해외통상거점센터운영" data-rate="92.37476034188035">
+      <td>487,681,195원</td>
+      <td>556,805원</td>
+      <td>99.9%</td>
+    </tr><tr data-team="수출전략" data-business="2026년 전북특별자치도해외통상거점센터운영" data-rate="92.55311931623932">
       <td class="team-cell">수출전략</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 전북특별자치도해외통상거점센터운영</span><span class="badge good">우수</span></div></td>
       <td>585,000,000원</td>
-      <td>540,392,348원</td>
-      <td>44,607,652원</td>
-      <td>92.4%</td>
+      <td>541,435,748원</td>
+      <td>43,564,252원</td>
+      <td>92.6%</td>
+    </tr><tr data-team="수출전략" data-business="2026년 전주시통상닥터운영" data-rate="86.79599999999999">
+      <td class="team-cell">수출전략</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 전주시통상닥터운영</span><span class="badge warn">보통</span></div></td>
+      <td>50,000,000원</td>
+      <td>43,398,000원</td>
+      <td>6,602,000원</td>
+      <td>86.8%</td>
+    </tr><tr data-team="수출전략" data-business="2026년 fta통상진흥센터운영(국비)" data-rate="84.31615980861244">
+      <td class="team-cell">수출전략</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 FTA통상진흥센터운영(국비)</span><span class="badge warn">보통</span></div></td>
+      <td>104,500,000원</td>
+      <td>88,110,387원</td>
+      <td>16,389,613원</td>
+      <td>84.3%</td>
     </tr><tr data-team="수출전략" data-business="2025년 완주군소공인맞춤형기업환경개선사업_이월" data-rate="79.19293429314982">
       <td class="team-cell">수출전략</td>
       <td class="business-cell"><div class="business-with-status"><span>2025년 완주군소공인맞춤형기업환경개선사업_이월</span><span class="badge warn">보통</span></div></td>
@@ -438,62 +452,48 @@
       <td>25,500,600원</td>
       <td>6,700,000원</td>
       <td>79.2%</td>
-    </tr><tr data-team="수출전략" data-business="2026년 fta통상진흥센터운영(국비)" data-rate="76.10532057416268">
+    </tr><tr data-team="수출전략" data-business="2026년 전북특별자치도수출통합지원센터운영" data-rate="76.49500923076923">
       <td class="team-cell">수출전략</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 FTA통상진흥센터운영(국비)</span><span class="badge warn">보통</span></div></td>
-      <td>104,500,000원</td>
-      <td>79,530,060원</td>
-      <td>24,969,940원</td>
-      <td>76.1%</td>
-    </tr><tr data-team="수출전략" data-business="2026년 찾아가는fta서비스사업운영" data-rate="65.98657718120805">
+      <td class="business-cell"><div class="business-with-status"><span>2026년 전북특별자치도수출통합지원센터운영</span><span class="badge warn">보통</span></div></td>
+      <td>650,000,000원</td>
+      <td>497,217,560원</td>
+      <td>152,782,440원</td>
+      <td>76.5%</td>
+    </tr><tr data-team="수출전략" data-business="2026년 찾아가는fta서비스사업운영" data-rate="74.23489932885906">
       <td class="team-cell">수출전략</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 찾아가는FTA서비스사업운영</span><span class="badge bad">관심</span></div></td>
       <td>59,600,000원</td>
-      <td>39,328,000원</td>
-      <td>20,272,000원</td>
-      <td>66.0%</td>
-    </tr><tr data-team="수출전략" data-business="2026년 전북특별자치도수출통합지원센터운영" data-rate="65.27814876923077">
-      <td class="team-cell">수출전략</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 전북특별자치도수출통합지원센터운영</span><span class="badge bad">관심</span></div></td>
-      <td>650,000,000원</td>
-      <td>424,307,967원</td>
-      <td>225,692,033원</td>
-      <td>65.3%</td>
-    </tr><tr data-team="수출전략" data-business="2026년 전주시통상닥터운영" data-rate="61.8992">
-      <td class="team-cell">수출전략</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 전주시통상닥터운영</span><span class="badge bad">관심</span></div></td>
-      <td>50,000,000원</td>
-      <td>30,949,600원</td>
-      <td>19,050,400원</td>
-      <td>61.9%</td>
-    </tr><tr data-team="수출전략" data-business="2026년 fta통상진흥센터운영(도비)" data-rate="51.62019816666666">
-      <td class="team-cell">수출전략</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 FTA통상진흥센터운영(도비)</span><span class="badge bad">관심</span></div></td>
-      <td>600,000,000원</td>
-      <td>309,721,189원</td>
-      <td>290,278,811원</td>
-      <td>51.6%</td>
-    </tr><tr data-team="수출전략" data-business="2026년 김제형통상닥터운영" data-rate="46.38197777777778">
+      <td>44,244,000원</td>
+      <td>15,356,000원</td>
+      <td>74.2%</td>
+    </tr><tr data-team="수출전략" data-business="2026년 김제형통상닥터운영" data-rate="68.73558888888888">
       <td class="team-cell">수출전략</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 김제형통상닥터운영</span><span class="badge bad">관심</span></div></td>
       <td>90,000,000원</td>
-      <td>41,743,780원</td>
-      <td>48,256,220원</td>
-      <td>46.4%</td>
-    </tr><tr data-team="수출전략" data-business="2026년 김제시통상마스터youth운영" data-rate="37.410875">
+      <td>61,862,030원</td>
+      <td>28,137,970원</td>
+      <td>68.7%</td>
+    </tr><tr data-team="수출전략" data-business="2026년 fta통상진흥센터운영(도비)" data-rate="64.79083428571428">
       <td class="team-cell">수출전략</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 김제시통상마스터Youth운영</span><span class="badge bad">관심</span></div></td>
-      <td>80,000,000원</td>
-      <td>29,928,700원</td>
-      <td>50,071,300원</td>
-      <td>37.4%</td>
-    </tr><tr data-team="수출전략" data-business="2026년 okfta컨설팅지원" data-rate="28.10344827586207">
+      <td class="business-cell"><div class="business-with-status"><span>2026년 FTA통상진흥센터운영(도비)</span><span class="badge bad">관심</span></div></td>
+      <td>700,000,000원</td>
+      <td>453,535,840원</td>
+      <td>246,464,160원</td>
+      <td>64.8%</td>
+    </tr><tr data-team="수출전략" data-business="2026년 okfta컨설팅지원" data-rate="52.93103448275862">
       <td class="team-cell">수출전략</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 OKFTA컨설팅지원</span><span class="badge bad">관심</span></div></td>
       <td>29,000,000원</td>
-      <td>8,150,000원</td>
-      <td>20,850,000원</td>
-      <td>28.1%</td>
+      <td>15,350,000원</td>
+      <td>13,650,000원</td>
+      <td>52.9%</td>
+    </tr><tr data-team="수출전략" data-business="2026년 김제시통상마스터youth운영" data-rate="42.765125">
+      <td class="team-cell">수출전략</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 김제시통상마스터Youth운영</span><span class="badge bad">관심</span></div></td>
+      <td>80,000,000원</td>
+      <td>34,212,100원</td>
+      <td>45,787,900원</td>
+      <td>42.8%</td>
     </tr><tr data-team="수출전략" data-business="2025년 찾아가는fta서비스사업운영_이월" data-rate="26.047560378350997">
       <td class="team-cell">수출전략</td>
       <td class="business-cell"><div class="business-with-status"><span>2025년 찾아가는FTA서비스사업운영_이월</span><span class="badge bad">관심</span></div></td>
@@ -501,69 +501,90 @@
       <td>9,334,000원</td>
       <td>26,500,450원</td>
       <td>26.0%</td>
-    </tr><tr data-team="수출전략" data-business="2026년 전주시수출바우처지원사업" data-rate="8.333333333333332">
+    </tr><tr data-team="수출전략" data-business="2026년 전주시수출바우처지원사업" data-rate="24.967073333333335">
       <td class="team-cell">수출전략</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 전주시수출바우처지원사업</span><span class="badge bad">관심</span></div></td>
       <td>30,000,000원</td>
-      <td>2,500,000원</td>
-      <td>27,500,000원</td>
-      <td>8.3%</td>
-    </tr><tr data-team="마케팅" data-business="2025년 전북생생장터운영_이월" data-rate="93.26731721626892">
+      <td>7,490,122원</td>
+      <td>22,509,878원</td>
+      <td>25.0%</td>
+    </tr><tr data-team="마케팅" data-business="2025년 전북생생장터운영_이월" data-rate="99.89774637193491">
       <td class="team-cell">마케팅</td>
       <td class="business-cell"><div class="business-with-status"><span>2025년 전북생생장터운영_이월</span><span class="badge good">우수</span></div></td>
       <td>57,951,000원</td>
-      <td>54,049,343원</td>
-      <td>3,901,657원</td>
-      <td>93.3%</td>
-    </tr><tr data-team="마케팅" data-business="2026년 우수상품온,오프라인판로개척지원" data-rate="85.445775">
+      <td>57,891,743원</td>
+      <td>59,257원</td>
+      <td>99.9%</td>
+    </tr><tr data-team="마케팅" data-business="2026년 농촌융복합산업통합마케팅지원사업" data-rate="99.5704">
       <td class="team-cell">마케팅</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 우수상품온,오프라인판로개척지원</span><span class="badge warn">보통</span></div></td>
-      <td>200,000,000원</td>
-      <td>170,891,550원</td>
-      <td>29,108,450원</td>
-      <td>85.4%</td>
-    </tr><tr data-team="마케팅" data-business="2026년 전북생생장터운영" data-rate="78.37689213333333">
+      <td class="business-cell"><div class="business-with-status"><span>2026년 농촌융복합산업통합마케팅지원사업</span><span class="badge good">우수</span></div></td>
+      <td>20,000,000원</td>
+      <td>19,914,080원</td>
+      <td>85,920원</td>
+      <td>99.6%</td>
+    </tr><tr data-team="마케팅" data-business="2026년 수산물공동브랜드육성" data-rate="98.817302">
+      <td class="team-cell">마케팅</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 수산물공동브랜드육성</span><span class="badge good">우수</span></div></td>
+      <td>50,000,000원</td>
+      <td>49,408,651원</td>
+      <td>591,349원</td>
+      <td>98.8%</td>
+    </tr><tr data-team="마케팅" data-business="2026년 전북놀고선물받고연계지원사업" data-rate="90.57266666666666">
+      <td class="team-cell">마케팅</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 전북놀고선물받고연계지원사업</span><span class="badge warn">보통</span></div></td>
+      <td>30,000,000원</td>
+      <td>27,171,800원</td>
+      <td>2,828,200원</td>
+      <td>90.6%</td>
+    </tr><tr data-team="마케팅" data-business="2026년 전북생생장터운영" data-rate="89.31221653333333">
       <td class="team-cell">마케팅</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 전북생생장터운영</span><span class="badge warn">보통</span></div></td>
       <td>750,000,000원</td>
-      <td>587,826,691원</td>
-      <td>162,173,309원</td>
-      <td>78.4%</td>
-    </tr><tr data-team="마케팅" data-business="2026년 농촌융복합산업통합마케팅지원사업" data-rate="70.7452">
+      <td>669,841,624원</td>
+      <td>80,158,376원</td>
+      <td>89.3%</td>
+    </tr><tr data-team="마케팅" data-business="2026년 농공상융합형중소기업전북생생장터전용판매관운영" data-rate="88.793935">
       <td class="team-cell">마케팅</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 농촌융복합산업통합마케팅지원사업</span><span class="badge bad">관심</span></div></td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 농공상융합형중소기업전북생생장터전용판매관운영</span><span class="badge warn">보통</span></div></td>
       <td>20,000,000원</td>
-      <td>14,149,040원</td>
-      <td>5,850,960원</td>
-      <td>70.7%</td>
-    </tr><tr data-team="마케팅" data-business="2026년 중소기업제품공공구매확대사업" data-rate="70.195">
+      <td>17,758,787원</td>
+      <td>2,241,213원</td>
+      <td>88.8%</td>
+    </tr><tr data-team="마케팅" data-business="2026년 우수상품온,오프라인판로개척지원" data-rate="88.188915">
+      <td class="team-cell">마케팅</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 우수상품온,오프라인판로개척지원</span><span class="badge warn">보통</span></div></td>
+      <td>200,000,000원</td>
+      <td>176,377,830원</td>
+      <td>23,622,170원</td>
+      <td>88.2%</td>
+    </tr><tr data-team="마케팅" data-business="2026년 전북상품오프라인마케팅지원사업" data-rate="87.91835">
+      <td class="team-cell">마케팅</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 전북상품오프라인마케팅지원사업</span><span class="badge warn">보통</span></div></td>
+      <td>100,000,000원</td>
+      <td>87,918,350원</td>
+      <td>12,081,650원</td>
+      <td>87.9%</td>
+    </tr><tr data-team="마케팅" data-business="2026년 중소기업온라인플랫폼판매지원사업" data-rate="81.60667777777778">
+      <td class="team-cell">마케팅</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 중소기업온라인플랫폼판매지원사업</span><span class="badge warn">보통</span></div></td>
+      <td>450,000,000원</td>
+      <td>367,230,050원</td>
+      <td>82,769,950원</td>
+      <td>81.6%</td>
+    </tr><tr data-team="마케팅" data-business="2026년 남원시중소기업온라인플랫폼판매지원" data-rate="78.44583076923077">
+      <td class="team-cell">마케팅</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 남원시중소기업온라인플랫폼판매지원</span><span class="badge warn">보통</span></div></td>
+      <td>130,000,000원</td>
+      <td>101,979,580원</td>
+      <td>28,020,420원</td>
+      <td>78.4%</td>
+    </tr><tr data-team="마케팅" data-business="2026년 중소기업제품공공구매확대사업" data-rate="70.29375">
       <td class="team-cell">마케팅</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 중소기업제품공공구매확대사업</span><span class="badge bad">관심</span></div></td>
       <td>40,000,000원</td>
-      <td>28,078,000원</td>
-      <td>11,922,000원</td>
-      <td>70.2%</td>
-    </tr><tr data-team="마케팅" data-business="2026년 전북놀고선물받고연계지원사업" data-rate="70.07337666666666">
-      <td class="team-cell">마케팅</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 전북놀고선물받고연계지원사업</span><span class="badge bad">관심</span></div></td>
-      <td>30,000,000원</td>
-      <td>21,022,013원</td>
-      <td>8,977,987원</td>
-      <td>70.1%</td>
-    </tr><tr data-team="마케팅" data-business="2026년 전북상품오프라인마케팅지원사업" data-rate="69.20994999999999">
-      <td class="team-cell">마케팅</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 전북상품오프라인마케팅지원사업</span><span class="badge bad">관심</span></div></td>
-      <td>100,000,000원</td>
-      <td>69,209,950원</td>
-      <td>30,790,050원</td>
-      <td>69.2%</td>
-    </tr><tr data-team="마케팅" data-business="2026년 농공상융합형중소기업전북생생장터전용판매관운영" data-rate="68.18506">
-      <td class="team-cell">마케팅</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 농공상융합형중소기업전북생생장터전용판매관운영</span><span class="badge bad">관심</span></div></td>
-      <td>20,000,000원</td>
-      <td>13,637,012원</td>
-      <td>6,362,988원</td>
-      <td>68.2%</td>
+      <td>28,117,500원</td>
+      <td>11,882,500원</td>
+      <td>70.3%</td>
     </tr><tr data-team="마케팅" data-business="2026년 중소기업맞춤형입찰정보서비스운영" data-rate="67.84719166666666">
       <td class="team-cell">마케팅</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 중소기업맞춤형입찰정보서비스운영</span><span class="badge bad">관심</span></div></td>
@@ -571,34 +592,13 @@
       <td>24,424,989원</td>
       <td>11,575,011원</td>
       <td>67.8%</td>
-    </tr><tr data-team="마케팅" data-business="2026년 수산물공동브랜드육성" data-rate="66.644012">
-      <td class="team-cell">마케팅</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 수산물공동브랜드육성</span><span class="badge bad">관심</span></div></td>
-      <td>50,000,000원</td>
-      <td>33,322,006원</td>
-      <td>16,677,994원</td>
-      <td>66.6%</td>
-    </tr><tr data-team="마케팅" data-business="2026년 중소기업온라인플랫폼판매지원사업" data-rate="62.921008888888885">
-      <td class="team-cell">마케팅</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 중소기업온라인플랫폼판매지원사업</span><span class="badge bad">관심</span></div></td>
-      <td>450,000,000원</td>
-      <td>283,144,540원</td>
-      <td>166,855,460원</td>
-      <td>62.9%</td>
-    </tr><tr data-team="마케팅" data-business="2026년 남원시중소기업온라인플랫폼판매지원" data-rate="58.22236923076923">
-      <td class="team-cell">마케팅</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 남원시중소기업온라인플랫폼판매지원</span><span class="badge bad">관심</span></div></td>
-      <td>130,000,000원</td>
-      <td>75,689,080원</td>
-      <td>54,310,920원</td>
-      <td>58.2%</td>
-    </tr><tr data-team="마케팅" data-business="2026년 해외온라인마케팅지원" data-rate="33.299675">
+    </tr><tr data-team="마케팅" data-business="2026년 해외온라인마케팅지원" data-rate="40.360575">
       <td class="team-cell">마케팅</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 해외온라인마케팅지원</span><span class="badge bad">관심</span></div></td>
       <td>200,000,000원</td>
-      <td>66,599,350원</td>
-      <td>133,400,650원</td>
-      <td>33.3%</td>
+      <td>80,721,150원</td>
+      <td>119,278,850원</td>
+      <td>40.4%</td>
     </tr><tr data-team="마케팅" data-business="2026년 로컬상품관입점지원" data-rate="20.54297638888889">
       <td class="team-cell">마케팅</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 로컬상품관입점지원</span><span class="badge bad">관심</span></div></td>
@@ -634,27 +634,34 @@
       <td>0원</td>
       <td>120,000원</td>
       <td>0.0%</td>
-    </tr><tr data-team="수출지원" data-business="2026년 중국광저우수출입상품교역회수출컨소시엄" data-rate="99.18577584437969">
+    </tr><tr data-team="수출지원" data-business="2026년 중국광저우수출입상품교역회수출컨소시엄" data-rate="99.99835022776706">
       <td class="team-cell">수출지원</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 중국광저우수출입상품교역회수출컨소시엄</span><span class="badge good">우수</span></div></td>
       <td>121,835,000원</td>
-      <td>120,842,990원</td>
-      <td>992,010원</td>
-      <td>99.2%</td>
-    </tr><tr data-team="수출지원" data-business="2026년 수출기업활성화지원사업" data-rate="91.68660513513514">
+      <td>121,832,990원</td>
+      <td>2,010원</td>
+      <td>100.0%</td>
+    </tr><tr data-team="수출지원" data-business="2026년 수출기업활성화지원사업" data-rate="96.06192662162162">
       <td class="team-cell">수출지원</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 수출기업활성화지원사업</span><span class="badge warn">보통</span></div></td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 수출기업활성화지원사업</span><span class="badge good">우수</span></div></td>
       <td>1,480,000,000원</td>
-      <td>1,356,961,756원</td>
-      <td>123,038,244원</td>
-      <td>91.7%</td>
-    </tr><tr data-team="수출지원" data-business="2026년 홍콩주얼리&amp;젬월드전시회지원" data-rate="88.22773075743638">
+      <td>1,421,716,514원</td>
+      <td>58,283,486원</td>
+      <td>96.1%</td>
+    </tr><tr data-team="수출지원" data-business="2026년 홍콩주얼리&amp;젬월드전시회지원" data-rate="93.16589696412143">
       <td class="team-cell">수출지원</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 홍콩주얼리&amp;젬월드전시회지원</span><span class="badge warn">보통</span></div></td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 홍콩주얼리&amp;젬월드전시회지원</span><span class="badge good">우수</span></div></td>
       <td>32,610,000원</td>
-      <td>28,771,063원</td>
-      <td>3,838,937원</td>
-      <td>88.2%</td>
+      <td>30,381,399원</td>
+      <td>2,228,601원</td>
+      <td>93.2%</td>
+    </tr><tr data-team="수출지원" data-business="2026년 전주k-프리미엄소비재호주무역사절단운영" data-rate="91.71303333333334">
+      <td class="team-cell">수출지원</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 전주K-프리미엄소비재호주무역사절단운영</span><span class="badge warn">보통</span></div></td>
+      <td>60,000,000원</td>
+      <td>55,027,820원</td>
+      <td>4,972,180원</td>
+      <td>91.7%</td>
     </tr><tr data-team="수출지원" data-business="2025년 국가혁신클러스터육성(비r&amp;d)3차년도_이월" data-rate="79.13726654684692">
       <td class="team-cell">수출지원</td>
       <td class="business-cell"><div class="business-with-status"><span>2025년 국가혁신클러스터육성(비R&amp;D)3차년도_이월</span><span class="badge warn">보통</span></div></td>
@@ -662,20 +669,13 @@
       <td>20,254,392원</td>
       <td>5,339,608원</td>
       <td>79.1%</td>
-    </tr><tr data-team="수출지원" data-business="2026년 전주k-프리미엄소비재호주무역사절단운영" data-rate="66.66666666666666">
-      <td class="team-cell">수출지원</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 전주K-프리미엄소비재호주무역사절단운영</span><span class="badge bad">관심</span></div></td>
-      <td>60,000,000원</td>
-      <td>40,000,000원</td>
-      <td>20,000,000원</td>
-      <td>66.7%</td>
-    </tr><tr data-team="수출지원" data-business="2026년 지역혁신클러스터육성사업" data-rate="65.7475284">
+    </tr><tr data-team="수출지원" data-business="2026년 지역혁신클러스터육성사업" data-rate="73.4230798">
       <td class="team-cell">수출지원</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 지역혁신클러스터육성사업</span><span class="badge bad">관심</span></div></td>
       <td>500,000,000원</td>
-      <td>328,737,642원</td>
-      <td>171,262,358원</td>
-      <td>65.7%</td>
+      <td>367,115,399원</td>
+      <td>132,884,601원</td>
+      <td>73.4%</td>
     </tr><tr data-team="일자리취업" data-business="2025년 직업교육혁신지구사업_이월" data-rate="98.22656200320773">
       <td class="team-cell">일자리취업</td>
       <td class="business-cell"><div class="business-with-status"><span>2025년 직업교육혁신지구사업_이월</span><span class="badge good">우수</span></div></td>
@@ -683,104 +683,118 @@
       <td>139,023,000원</td>
       <td>2,510,000원</td>
       <td>98.2%</td>
-    </tr><tr data-team="일자리취업" data-business="2026년 육아휴직대체인력근로자지원" data-rate="92.43385542168674">
+    </tr><tr data-team="일자리취업" data-business="2026년 육아휴직대체인력근로자지원" data-rate="92.68686746987952">
       <td class="team-cell">일자리취업</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 육아휴직대체인력근로자지원</span><span class="badge good">우수</span></div></td>
       <td>166,000,000원</td>
-      <td>153,440,200원</td>
-      <td>12,559,800원</td>
-      <td>92.4%</td>
-    </tr><tr data-team="일자리취업" data-business="2026년 초등학부모10시출근제도입중소기업지원" data-rate="79.4617142857143">
+      <td>153,860,200원</td>
+      <td>12,139,800원</td>
+      <td>92.7%</td>
+    </tr><tr data-team="일자리취업" data-business="2026년 초등학부모10시출근제도입중소기업지원" data-rate="89.92599999999999">
       <td class="team-cell">일자리취업</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 초등학부모10시출근제도입중소기업지원</span><span class="badge warn">보통</span></div></td>
       <td>140,000,000원</td>
-      <td>111,246,400원</td>
-      <td>28,753,600원</td>
-      <td>79.5%</td>
-    </tr><tr data-team="일자리취업" data-business="2026년 지역특화형비자사업" data-rate="72.82154221061793">
+      <td>125,896,400원</td>
+      <td>14,103,600원</td>
+      <td>89.9%</td>
+    </tr><tr data-team="일자리취업" data-business="2026년 전북형청년친화기업육성사업" data-rate="87.62515172413792">
       <td class="team-cell">일자리취업</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 지역특화형비자사업</span><span class="badge bad">관심</span></div></td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 전북형청년친화기업육성사업</span><span class="badge warn">보통</span></div></td>
+      <td>290,000,000원</td>
+      <td>254,112,940원</td>
+      <td>35,887,060원</td>
+      <td>87.6%</td>
+    </tr><tr data-team="일자리취업" data-business="2026년 지역특화형비자사업" data-rate="81.64658659704091">
+      <td class="team-cell">일자리취업</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 지역특화형비자사업</span><span class="badge warn">보통</span></div></td>
       <td>287,250,000원</td>
-      <td>209,179,880원</td>
-      <td>78,070,120원</td>
-      <td>72.8%</td>
-    </tr><tr data-team="일자리취업" data-business="2026년 전북특별자치도일자리센터운영사업" data-rate="72.30816988888888">
+      <td>234,529,820원</td>
+      <td>52,720,180원</td>
+      <td>81.6%</td>
+    </tr><tr data-team="일자리취업" data-business="2026년 기능우수인력도내중소기업취업지원" data-rate="79.4184938271605">
       <td class="team-cell">일자리취업</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 전북특별자치도일자리센터운영사업</span><span class="badge bad">관심</span></div></td>
-      <td>900,000,000원</td>
-      <td>650,773,529원</td>
-      <td>249,226,471원</td>
-      <td>72.3%</td>
-    </tr><tr data-team="일자리취업" data-business="2026년 기능우수인력도내중소기업취업지원" data-rate="71.29071604938272">
-      <td class="team-cell">일자리취업</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 기능우수인력도내중소기업취업지원</span><span class="badge bad">관심</span></div></td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 기능우수인력도내중소기업취업지원</span><span class="badge warn">보통</span></div></td>
       <td>162,000,000원</td>
-      <td>115,490,960원</td>
-      <td>46,509,040원</td>
-      <td>71.3%</td>
-    </tr><tr data-team="일자리취업" data-business="2025년 청년친화친구기업지원사업_이월" data-rate="64.01778014475258">
+      <td>128,657,960원</td>
+      <td>33,342,040원</td>
+      <td>79.4%</td>
+    </tr><tr data-team="일자리취업" data-business="2026년 전북특별자치도일자리센터운영사업" data-rate="79.29495266666666">
+      <td class="team-cell">일자리취업</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 전북특별자치도일자리센터운영사업</span><span class="badge warn">보통</span></div></td>
+      <td>900,000,000원</td>
+      <td>713,654,574원</td>
+      <td>186,345,426원</td>
+      <td>79.3%</td>
+    </tr><tr data-team="일자리취업" data-business="2025년 청년친화친구기업지원사업_이월" data-rate="65.99571787089728">
       <td class="team-cell">일자리취업</td>
       <td class="business-cell"><div class="business-with-status"><span>2025년 청년친화친구기업지원사업_이월</span><span class="badge bad">관심</span></div></td>
       <td>200,236,840원</td>
-      <td>128,187,180원</td>
-      <td>72,049,660원</td>
-      <td>64.0%</td>
-    </tr><tr data-team="일자리취업" data-business="2026년 직업교육혁신지구사업" data-rate="53.614223666666675">
+      <td>132,147,740원</td>
+      <td>68,089,100원</td>
+      <td>66.0%</td>
+    </tr><tr data-team="일자리취업" data-business="2026년 직업교육혁신지구사업" data-rate="56.95826366666667">
       <td class="team-cell">일자리취업</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 직업교육혁신지구사업</span><span class="badge bad">관심</span></div></td>
       <td>600,000,000원</td>
-      <td>321,685,342원</td>
-      <td>278,314,658원</td>
-      <td>53.6%</td>
-    </tr><tr data-team="일자리취업" data-business="2025년 청년나래일자리지원사업(이음플러스)_이월" data-rate="50.973724631990514">
+      <td>341,749,582원</td>
+      <td>258,250,418원</td>
+      <td>57.0%</td>
+    </tr><tr data-team="일자리취업" data-business="2025년 청년나래일자리지원사업(이음플러스)_이월" data-rate="52.44948128809288">
       <td class="team-cell">일자리취업</td>
       <td class="business-cell"><div class="business-with-status"><span>2025년 청년나래일자리지원사업(이음플러스)_이월</span><span class="badge bad">관심</span></div></td>
       <td>277,004,341원</td>
-      <td>141,199,430원</td>
-      <td>135,804,911원</td>
-      <td>51.0%</td>
-    </tr><tr data-team="일자리취업" data-business="2026년 전북형청년친화기업육성사업" data-rate="49.90139310344828">
-      <td class="team-cell">일자리취업</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 전북형청년친화기업육성사업</span><span class="badge bad">관심</span></div></td>
-      <td>290,000,000원</td>
-      <td>144,714,040원</td>
-      <td>145,285,960원</td>
-      <td>49.9%</td>
-    </tr><tr data-team="일자리취업" data-business="2026년 신중년유연근무형일자리지원사업" data-rate="13.08987545289855">
+      <td>145,287,340원</td>
+      <td>131,717,001원</td>
+      <td>52.4%</td>
+    </tr><tr data-team="일자리취업" data-business="2026년 신중년유연근무형일자리지원사업" data-rate="17.162139945652175">
       <td class="team-cell">일자리취업</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 신중년유연근무형일자리지원사업</span><span class="badge bad">관심</span></div></td>
       <td>441,600,000원</td>
-      <td>57,804,890원</td>
-      <td>383,795,110원</td>
-      <td>13.1%</td>
-    </tr><tr data-team="소상공인지원" data-business="2026년 소상공인온라인판로지원사업" data-rate="90.1606425">
+      <td>75,788,010원</td>
+      <td>365,811,990원</td>
+      <td>17.2%</td>
+    </tr><tr data-team="소상공인지원" data-business="2026년 로컬창업기업육성사업(로컬기업육성)" data-rate="93.48307623520692">
       <td class="team-cell">소상공인지원</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 소상공인온라인판로지원사업</span><span class="badge warn">보통</span></div></td>
-      <td>400,000,000원</td>
-      <td>360,642,570원</td>
-      <td>39,357,430원</td>
-      <td>90.2%</td>
-    </tr><tr data-team="소상공인지원" data-business="2026년 로컬창업기업육성사업(로컬기업육성)" data-rate="87.70198076194926">
-      <td class="team-cell">소상공인지원</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 로컬창업기업육성사업(로컬기업육성)</span><span class="badge warn">보통</span></div></td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 로컬창업기업육성사업(로컬기업육성)</span><span class="badge good">우수</span></div></td>
       <td>1,241,290,000원</td>
-      <td>1,088,635,917원</td>
-      <td>152,654,083원</td>
-      <td>87.7%</td>
-    </tr><tr data-team="소상공인지원" data-business="2026년 전북소상공인든든보험" data-rate="74.07764235294117">
+      <td>1,160,396,077원</td>
+      <td>80,893,923원</td>
+      <td>93.5%</td>
+    </tr><tr data-team="소상공인지원" data-business="2026년 소상공인온라인판로지원사업" data-rate="92.80425249999999">
       <td class="team-cell">소상공인지원</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 전북소상공인든든보험</span><span class="badge bad">관심</span></div></td>
-      <td>850,000,000원</td>
-      <td>629,659,960원</td>
-      <td>220,340,040원</td>
-      <td>74.1%</td>
-    </tr><tr data-team="소상공인지원" data-business="2026년 전북천년명가육성사업" data-rate="71.0271304347826">
+      <td class="business-cell"><div class="business-with-status"><span>2026년 소상공인온라인판로지원사업</span><span class="badge good">우수</span></div></td>
+      <td>400,000,000원</td>
+      <td>371,217,010원</td>
+      <td>28,782,990원</td>
+      <td>92.8%</td>
+    </tr><tr data-team="소상공인지원" data-business="2026년 전북천년명가육성사업" data-rate="89.95652173913044">
       <td class="team-cell">소상공인지원</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 전북천년명가육성사업</span><span class="badge bad">관심</span></div></td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 전북천년명가육성사업</span><span class="badge warn">보통</span></div></td>
       <td>230,000,000원</td>
-      <td>163,362,400원</td>
-      <td>66,637,600원</td>
-      <td>71.0%</td>
+      <td>206,900,000원</td>
+      <td>23,100,000원</td>
+      <td>90.0%</td>
+    </tr><tr data-team="소상공인지원" data-business="2026년 폐업소상공인사업정리지원사업" data-rate="78.94378">
+      <td class="team-cell">소상공인지원</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 폐업소상공인사업정리지원사업</span><span class="badge warn">보통</span></div></td>
+      <td>100,000,000원</td>
+      <td>78,943,780원</td>
+      <td>21,056,220원</td>
+      <td>78.9%</td>
+    </tr><tr data-team="소상공인지원" data-business="2026년 전북민생솔루션" data-rate="76.3023432">
+      <td class="team-cell">소상공인지원</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 전북민생솔루션</span><span class="badge warn">보통</span></div></td>
+      <td>500,000,000원</td>
+      <td>381,511,716원</td>
+      <td>118,488,284원</td>
+      <td>76.3%</td>
+    </tr><tr data-team="소상공인지원" data-business="2026년 전북소상공인든든보험" data-rate="75.69974235294119">
+      <td class="team-cell">소상공인지원</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 전북소상공인든든보험</span><span class="badge warn">보통</span></div></td>
+      <td>850,000,000원</td>
+      <td>643,447,810원</td>
+      <td>206,552,190원</td>
+      <td>75.7%</td>
     </tr><tr data-team="소상공인지원" data-business="2026년 로컬창업기업육성사업(모두의창업)" data-rate="70.35928143712576">
       <td class="team-cell">소상공인지원</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 로컬창업기업육성사업(모두의창업)</span><span class="badge bad">관심</span></div></td>
@@ -788,13 +802,6 @@
       <td>11,750,000원</td>
       <td>4,950,000원</td>
       <td>70.4%</td>
-    </tr><tr data-team="소상공인지원" data-business="2026년 전북민생솔루션" data-rate="68.1252792">
-      <td class="team-cell">소상공인지원</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 전북민생솔루션</span><span class="badge bad">관심</span></div></td>
-      <td>500,000,000원</td>
-      <td>340,626,396원</td>
-      <td>159,373,604원</td>
-      <td>68.1%</td>
     </tr><tr data-team="소상공인지원" data-business="2025년 소상공인온라인판로지원사업_이월" data-rate="65.78947368421053">
       <td class="team-cell">소상공인지원</td>
       <td class="business-cell"><div class="business-with-status"><span>2025년 소상공인온라인판로지원사업_이월</span><span class="badge bad">관심</span></div></td>
@@ -809,20 +816,13 @@
       <td>3,200,000원</td>
       <td>1,800,000원</td>
       <td>64.0%</td>
-    </tr><tr data-team="소상공인지원" data-business="2026년 폐업소상공인사업정리지원사업" data-rate="61.03828">
-      <td class="team-cell">소상공인지원</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 폐업소상공인사업정리지원사업</span><span class="badge bad">관심</span></div></td>
-      <td>100,000,000원</td>
-      <td>61,038,280원</td>
-      <td>38,961,720원</td>
-      <td>61.0%</td>
-    </tr><tr data-team="소상공인지원" data-business="2026년 새출발재기지원사업" data-rate="32.0556705">
+    </tr><tr data-team="소상공인지원" data-business="2026년 새출발재기지원사업" data-rate="51.909943999999996">
       <td class="team-cell">소상공인지원</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 새출발재기지원사업</span><span class="badge bad">관심</span></div></td>
       <td>200,000,000원</td>
-      <td>64,111,341원</td>
-      <td>135,888,659원</td>
-      <td>32.1%</td>
+      <td>103,819,888원</td>
+      <td>96,180,112원</td>
+      <td>51.9%</td>
     </tr><tr data-team="소상공인지원" data-business="2025년 1인자영업자사회보험료지원_이월" data-rate="24.956279069767444">
       <td class="team-cell">소상공인지원</td>
       <td class="business-cell"><div class="business-with-status"><span>2025년 1인자영업자사회보험료지원_이월</span><span class="badge bad">관심</span></div></td>
@@ -830,6 +830,13 @@
       <td>10,731,200원</td>
       <td>32,268,800원</td>
       <td>25.0%</td>
+    </tr><tr data-team="소상공인지원" data-business="2026년 전북로컬창업타운조성사업" data-rate="0">
+      <td class="team-cell">소상공인지원</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 전북로컬창업타운조성사업</span><span class="badge bad">관심</span></div></td>
+      <td>750,000,000원</td>
+      <td>0원</td>
+      <td>750,000,000원</td>
+      <td>0.0%</td>
     </tr><tr data-team="소상공인육성" data-business="2026년 로컬브랜드활용관광콘텐츠활성화사업" data-rate="100">
       <td class="team-cell">소상공인육성</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 로컬브랜드활용관광콘텐츠활성화사업</span><span class="badge good">우수</span></div></td>
@@ -844,27 +851,34 @@
       <td>98,000,000원</td>
       <td>0원</td>
       <td>100.0%</td>
-    </tr><tr data-team="소상공인육성" data-business="2026년 순창장류소공인특화지원센터운영(11차년도)" data-rate="84.33375536585366">
+    </tr><tr data-team="소상공인육성" data-business="2026년 순창장류소공인특화지원센터운영(11차년도)" data-rate="89.61278707317074">
       <td class="team-cell">소상공인육성</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 순창장류소공인특화지원센터운영(11차년도)</span><span class="badge warn">보통</span></div></td>
       <td>410,000,000원</td>
-      <td>345,768,397원</td>
-      <td>64,231,603원</td>
-      <td>84.3%</td>
-    </tr><tr data-team="소상공인육성" data-business="2026년 소상공인희망센터운영" data-rate="71.464944">
+      <td>367,412,427원</td>
+      <td>42,587,573원</td>
+      <td>89.6%</td>
+    </tr><tr data-team="소상공인육성" data-business="2026년 중장년기술창업센터운영(도비)" data-rate="86.71394">
       <td class="team-cell">소상공인육성</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 소상공인희망센터운영</span><span class="badge bad">관심</span></div></td>
-      <td>600,000,000원</td>
-      <td>428,789,664원</td>
-      <td>171,210,336원</td>
-      <td>71.5%</td>
-    </tr><tr data-team="소상공인육성" data-business="2026년 중장년기술창업센터운영(도비)" data-rate="69.80004">
-      <td class="team-cell">소상공인육성</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 중장년기술창업센터운영(도비)</span><span class="badge bad">관심</span></div></td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 중장년기술창업센터운영(도비)</span><span class="badge warn">보통</span></div></td>
       <td>50,000,000원</td>
-      <td>34,900,020원</td>
-      <td>15,099,980원</td>
-      <td>69.8%</td>
+      <td>43,356,970원</td>
+      <td>6,643,030원</td>
+      <td>86.7%</td>
+    </tr><tr data-team="소상공인육성" data-business="2026년 소상공인희망센터운영" data-rate="81.22466433333332">
+      <td class="team-cell">소상공인육성</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 소상공인희망센터운영</span><span class="badge warn">보통</span></div></td>
+      <td>600,000,000원</td>
+      <td>487,347,986원</td>
+      <td>112,652,014원</td>
+      <td>81.2%</td>
+    </tr><tr data-team="소상공인육성" data-business="2026년 중장년기술창업센터운영(국비)" data-rate="75.37546666666667">
+      <td class="team-cell">소상공인육성</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 중장년기술창업센터운영(국비)</span><span class="badge warn">보통</span></div></td>
+      <td>75,000,000원</td>
+      <td>56,531,600원</td>
+      <td>18,468,400원</td>
+      <td>75.4%</td>
     </tr><tr data-team="소상공인육성" data-business="2025년 순창장류소공인특화지원센터운영(10차)_이월" data-rate="58.944856494432365">
       <td class="team-cell">소상공인육성</td>
       <td class="business-cell"><div class="business-with-status"><span>2025년 순창장류소공인특화지원센터운영(10차)_이월</span><span class="badge bad">관심</span></div></td>
@@ -872,83 +886,76 @@
       <td>11,608,010원</td>
       <td>8,084,989원</td>
       <td>58.9%</td>
-    </tr><tr data-team="소상공인육성" data-business="2026년 중장년기술창업센터운영(국비)" data-rate="54.340826666666665">
-      <td class="team-cell">소상공인육성</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 중장년기술창업센터운영(국비)</span><span class="badge bad">관심</span></div></td>
-      <td>75,000,000원</td>
-      <td>40,755,620원</td>
-      <td>34,244,380원</td>
-      <td>54.3%</td>
-    </tr><tr data-team="공동체정책" data-business="2026년 전북사회적경제혁신타운운영" data-rate="56.26591964144466">
+    </tr><tr data-team="공동체정책" data-business="2026년 지역생태계활성화전략사업(통합돌봄)" data-rate="83.91465308720561">
       <td class="team-cell">공동체정책</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 전북사회적경제혁신타운운영</span><span class="badge bad">관심</span></div></td>
-      <td>1,908,994,000원</td>
-      <td>1,074,113,030원</td>
-      <td>834,880,970원</td>
-      <td>56.3%</td>
-    </tr><tr data-team="공동체정책" data-business="2026년 지역생태계활성화전략사업(통합돌봄)" data-rate="54.312885635476334">
-      <td class="team-cell">공동체정책</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 지역생태계활성화전략사업(통합돌봄)</span><span class="badge bad">관심</span></div></td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 지역생태계활성화전략사업(통합돌봄)</span><span class="badge warn">보통</span></div></td>
       <td>942,600,000원</td>
-      <td>511,953,260원</td>
-      <td>430,646,740원</td>
-      <td>54.3%</td>
-    </tr><tr data-team="공동체정책" data-business="2026년 사회적기업창업경영지원운영사업" data-rate="50.8869881093745">
+      <td>790,979,520원</td>
+      <td>151,620,480원</td>
+      <td>83.9%</td>
+    </tr><tr data-team="공동체정책" data-business="2026년 사회적기업창업경영지원운영사업" data-rate="66.357653486954">
       <td class="team-cell">공동체정책</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 사회적기업창업경영지원운영사업</span><span class="badge bad">관심</span></div></td>
       <td>1,246,360,000원</td>
-      <td>634,235,065원</td>
-      <td>612,124,935원</td>
-      <td>50.9%</td>
-    </tr><tr data-team="공동체정책" data-business="2026년 지역생태계활성화전략사업(노동통합)" data-rate="48.153193825588794">
+      <td>827,055,250원</td>
+      <td>419,304,750원</td>
+      <td>66.4%</td>
+    </tr><tr data-team="공동체정책" data-business="2026년 전북사회적경제혁신타운운영" data-rate="63.52339242553931">
+      <td class="team-cell">공동체정책</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 전북사회적경제혁신타운운영</span><span class="badge bad">관심</span></div></td>
+      <td>1,908,994,000원</td>
+      <td>1,212,657,750원</td>
+      <td>696,336,250원</td>
+      <td>63.5%</td>
+    </tr><tr data-team="공동체정책" data-business="2026년 지역생태계활성화전략사업(노동통합)" data-rate="58.48214035646085">
       <td class="team-cell">공동체정책</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 지역생태계활성화전략사업(노동통합)</span><span class="badge bad">관심</span></div></td>
       <td>628,400,000원</td>
-      <td>302,594,670원</td>
-      <td>325,805,330원</td>
-      <td>48.2%</td>
-    </tr><tr data-team="공동체정책" data-business="2026년 사회적연대경제청년일경험시범사업" data-rate="40.56333090655862">
+      <td>367,501,770원</td>
+      <td>260,898,230원</td>
+      <td>58.5%</td>
+    </tr><tr data-team="공동체정책" data-business="2026년 사회적연대경제청년일경험시범사업" data-rate="54.84585496328185">
       <td class="team-cell">공동체정책</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 사회적연대경제청년일경험시범사업</span><span class="badge bad">관심</span></div></td>
       <td>126,368,000원</td>
-      <td>51,259,070원</td>
-      <td>75,108,930원</td>
-      <td>40.6%</td>
-    </tr><tr data-team="공동체정책" data-business="2026년 완주군사회적경제기본계획수립연구용역" data-rate="25.34995112414467">
+      <td>69,307,610원</td>
+      <td>57,060,390원</td>
+      <td>54.8%</td>
+    </tr><tr data-team="공동체정책" data-business="2026년 완주군사회적경제기본계획수립연구용역" data-rate="26.425219941348978">
       <td class="team-cell">공동체정책</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 완주군사회적경제기본계획수립연구용역</span><span class="badge bad">관심</span></div></td>
       <td>20,460,000원</td>
-      <td>5,186,600원</td>
-      <td>15,273,400원</td>
-      <td>25.3%</td>
-    </tr><tr data-team="사회적경제육성" data-business="2026년 마을기업육성사업" data-rate="75.50650386178862">
+      <td>5,406,600원</td>
+      <td>15,053,400원</td>
+      <td>26.4%</td>
+    </tr><tr data-team="사회적경제육성" data-business="2026년 마을기업육성사업" data-rate="84.08885955284553">
       <td class="team-cell">사회적경제육성</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 마을기업육성사업</span><span class="badge warn">보통</span></div></td>
       <td>492,000,000원</td>
-      <td>371,491,999원</td>
-      <td>120,508,001원</td>
-      <td>75.5%</td>
-    </tr><tr data-team="인력양성" data-business="2026년 산업구조변화대응등특화훈련" data-rate="66.80144">
+      <td>413,717,189원</td>
+      <td>78,282,811원</td>
+      <td>84.1%</td>
+    </tr><tr data-team="인력양성" data-business="2026년 전북형채용연계직무교육" data-rate="91.33333333333333">
       <td class="team-cell">인력양성</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 산업구조변화대응등특화훈련</span><span class="badge bad">관심</span></div></td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 전북형채용연계직무교육</span><span class="badge warn">보통</span></div></td>
+      <td>60,000,000원</td>
+      <td>54,800,000원</td>
+      <td>5,200,000원</td>
+      <td>91.3%</td>
+    </tr><tr data-team="인력양성" data-business="2026년 산업구조변화대응등특화훈련" data-rate="75.84627846153846">
+      <td class="team-cell">인력양성</td>
+      <td class="business-cell"><div class="business-with-status"><span>2026년 산업구조변화대응등특화훈련</span><span class="badge warn">보통</span></div></td>
       <td>130,000,000원</td>
-      <td>86,841,872원</td>
-      <td>43,158,128원</td>
-      <td>66.8%</td>
-    </tr><tr data-team="인력양성" data-business="2026년 지역산업맞춤형인력양성사업" data-rate="53.07454850993377">
+      <td>98,600,162원</td>
+      <td>31,399,838원</td>
+      <td>75.8%</td>
+    </tr><tr data-team="인력양성" data-business="2026년 지역산업맞춤형인력양성사업" data-rate="60.56217102649006">
       <td class="team-cell">인력양성</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 지역산업맞춤형인력양성사업</span><span class="badge bad">관심</span></div></td>
       <td>604,000,000원</td>
-      <td>320,570,273원</td>
-      <td>283,429,727원</td>
-      <td>53.1%</td>
-    </tr><tr data-team="인력양성" data-business="2026년 전북형채용연계직무교육" data-rate="0">
-      <td class="team-cell">인력양성</td>
-      <td class="business-cell"><div class="business-with-status"><span>2026년 전북형채용연계직무교육</span><span class="badge bad">관심</span></div></td>
-      <td>60,000,000원</td>
-      <td>0원</td>
-      <td>60,000,000원</td>
-      <td>0.0%</td>
+      <td>365,795,513원</td>
+      <td>238,204,487원</td>
+      <td>60.6%</td>
     </tr><tr data-team="일자리창출" data-business="2026년 도농상생형고용플랫폼조성프로젝트" data-rate="100">
       <td class="team-cell">일자리창출</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 도농상생형고용플랫폼조성프로젝트</span><span class="badge good">우수</span></div></td>
@@ -956,73 +963,53 @@
       <td>4,049,000,000원</td>
       <td>0원</td>
       <td>100.0%</td>
-    </tr><tr data-team="일자리창출" data-business="2026년 지역산업맞춤형일자리창출지원사업" data-rate="66.03587">
+    </tr><tr data-team="일자리창출" data-business="2026년 지역산업맞춤형일자리창출지원사업" data-rate="71.727502">
       <td class="team-cell">일자리창출</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 지역산업맞춤형일자리창출지원사업</span><span class="badge bad">관심</span></div></td>
       <td>250,000,000원</td>
-      <td>165,089,675원</td>
-      <td>84,910,325원</td>
-      <td>66.0%</td>
-    </tr><tr data-team="일자리창출" data-business="26년 농생명산업및새만금고용특구일자리생태계조성프젝트" data-rate="55.95107">
+      <td>179,318,755원</td>
+      <td>70,681,245원</td>
+      <td>71.7%</td>
+    </tr><tr data-team="일자리창출" data-business="26년 농생명산업및새만금고용특구일자리생태계조성프젝트" data-rate="58.7314725">
       <td class="team-cell">일자리창출</td>
       <td class="business-cell"><div class="business-with-status"><span>26년 농생명산업및새만금고용특구일자리생태계조성프젝트</span><span class="badge bad">관심</span></div></td>
       <td>400,000,000원</td>
-      <td>223,804,280원</td>
-      <td>176,195,720원</td>
-      <td>56.0%</td>
-    </tr><tr data-team="일자리창출" data-business="2026년 기초이음프로젝트(관광)" data-rate="38.84676666666667">
+      <td>234,925,890원</td>
+      <td>165,074,110원</td>
+      <td>58.7%</td>
+    </tr><tr data-team="일자리창출" data-business="2026년 기초이음프로젝트(관광)" data-rate="41.021766666666664">
       <td class="team-cell">일자리창출</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 기초이음프로젝트(관광)</span><span class="badge bad">관심</span></div></td>
       <td>60,000,000원</td>
-      <td>23,308,060원</td>
-      <td>36,691,940원</td>
-      <td>38.8%</td>
-    </tr><tr data-team="일자리창출" data-business="2026년 기초이음프로젝트(바이오)" data-rate="33.71293333333333">
+      <td>24,613,060원</td>
+      <td>35,386,940원</td>
+      <td>41.0%</td>
+    </tr><tr data-team="일자리창출" data-business="2026년 기초이음프로젝트(바이오)" data-rate="35.96293333333334">
       <td class="team-cell">일자리창출</td>
       <td class="business-cell"><div class="business-with-status"><span>2026년 기초이음프로젝트(바이오)</span><span class="badge bad">관심</span></div></td>
       <td>60,000,000원</td>
-      <td>20,227,760원</td>
-      <td>39,772,240원</td>
-      <td>33.7%</td>
+      <td>21,577,760원</td>
+      <td>38,422,240원</td>
+      <td>36.0%</td>
     </tr></tbody>
       </table>
     </div>
   </section>
 
-  <div class="foot" id="generatedAt">생성 시각: 2026. 11. 3. 오전 9:30:50</div>
+  <div class="foot" id="generatedAt">생성 시각: 2026. 12. 21. 오전 10:21:43</div>
 </div>
 
 <div class="modal-backdrop" id="businessModal" aria-hidden="true">
   <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="businessChartTitle">
     <div class="modal-header">
       <div>
-        <h2 id="businessChartTitle">일자리창출 사업별 누적 집행액</h2>
-        <div class="desc" id="businessChartDesc">5개 사업 · 우수 95% 이상 · 보통 70% 이상 95% 미만 · 관심 70% 미만</div>
+        <h2 id="businessChartTitle">사업별 누적 집행액</h2>
+        <div class="desc" id="businessChartDesc"></div>
       </div>
       <button type="button" id="businessModalClose" class="modal-close" aria-label="팝업 닫기">×</button>
     </div>
     <div class="modal-body">
-      <div class="modal-chartbox" id="businessChartBox" style="height: auto;"><div class="native-chart"><button type="button" class="native-row" data-index="0" disabled="">
-      <span class="native-name">2026년 도농상생형고용플랫폼조성프로젝트</span>
-      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:100%"></span></span>
-      <span class="native-label"><b>100.0%</b> <span class="badge good">우수</span><small>(40.5억원 / 40.5억원)</small></span>
-    </button><button type="button" class="native-row" data-index="1" disabled="">
-      <span class="native-name">26년 농생명산업및새만금고용특구일자리생태계조성프젝트</span>
-      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:100%"></span></span>
-      <span class="native-label"><b>178.7%</b> <span class="badge good">우수</span><small>(4억원 / 2.2억원)</small></span>
-    </button><button type="button" class="native-row" data-index="2" disabled="">
-      <span class="native-name">2026년 지역산업맞춤형일자리창출지원사업</span>
-      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:100%"></span></span>
-      <span class="native-label"><b>151.4%</b> <span class="badge good">우수</span><small>(2.5억원 / 1.7억원)</small></span>
-    </button><button type="button" class="native-row" data-index="3" disabled="">
-      <span class="native-name">2026년 기초이음프로젝트(관광)</span>
-      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:100%"></span></span>
-      <span class="native-label"><b>257.4%</b> <span class="badge good">우수</span><small>(0.6억원 / 0.2억원)</small></span>
-    </button><button type="button" class="native-row" data-index="4" disabled="">
-      <span class="native-name">2026년 기초이음프로젝트(바이오)</span>
-      <span class="native-bars"><span class="native-budget" style="width:100%"></span><span class="native-spent" style="width:100%"></span></span>
-      <span class="native-label"><b>296.6%</b> <span class="badge good">우수</span><small>(0.6억원 / 0.2억원)</small></span>
-    </button></div></div>
+      <div class="modal-chartbox" id="businessChartBox"><canvas id="businessAmountChart"></canvas></div>
     </div>
   </div>
 </div>
@@ -1030,7 +1017,7 @@
 <script>
 const DISTRIBUTION_MODE = true;
 const STATUS_THRESHOLDS = {good:92, warn:75};
-const SAMPLE_CSV = "기준월,팀명,사업명,예산액,누적집행액\n2026-10,미래전략,2026년 제7회지니포럼운영,250000000,246148100\n2026-10,미래전략,2026년 제3회전북포럼운영,200000000,152599900\n2026-10,미래전략,2026년 전북에너지생태계활성화지원사업,100000000,25682120\n2026-10,미래전략,2025년 전북대RISE바이오전자약물전달시스템개발_이월,8471900,8455040\n2026-10,미래전략,2026년 전북대RISE바이오전자약물전달시스템개발사업,30000000,0\n2026-10,스타트업이노베이션,2026년 전북시제품제작지원사업,200000000,76911150\n2026-10,스타트업이노베이션,2026년 K-바이오헬스연계협력지원사업,150000000,27902650\n2026-10,스타트업이노베이션,2026년 K-바이오헬스지역센터지원사업(국비),700000000,591701890\n2026-10,스타트업이노베이션,2026년 K-바이오헬스지역센터지원사업(도비),351000000,217456448\n2026-10,스타트업이노베이션,2026년 J-BioValley공간조성,50000000,43128490\n2026-10,기업성장,2026년 전북특별자치도돋움기업육성사업,2700000000,2517990170\n2026-10,기업성장,2026년 전북특별자치도도약기업육성사업,1700000000,1604377397\n2026-10,기업성장,2026년 소기업혁신역량강화사업,2400000000,2223458477\n2026-10,기업성장,2026년 농공단지입주기업경영활성화,400000000,391865900\n2026-10,기업성장,2026년 고창군기업ESG경영지원구축사업,10000000,2339900\n2026-10,자금지원,2026년 전북특별자치도중소기업육성자금운영,290000000,205796050\n2026-10,현장지원,2026년 전북특별자치도중소기업종합지원시스템운영,240000000,198269760\n2026-10,현장지원,2026년 중견기업네트워크구축지원,20000000,2438400\n2026-10,수출전략,2026년 전북특별자치도해외통상거점센터운영,585000000,540392348\n2026-10,수출전략,2026년 FTA통상진흥센터운영(국비),104500000,79530060\n2026-10,수출전략,2026년 FTA통상진흥센터운영(도비),600000000,309721189\n2026-10,수출전략,2026년 찾아가는FTA서비스사업운영,59600000,39328000\n2026-10,수출전략,2026년 해외사무소운영,488238000,479666465\n2026-10,수출전략,2026년 일본해외사무소운영,60900000,60899991\n2026-10,수출전략,2026년 OKFTA컨설팅지원,29000000,8150000\n2026-10,수출전략,2026년 전북특별자치도수출통합지원센터운영,650000000,424307967\n2026-10,수출전략,2026년 전주시통상닥터운영,50000000,30949600\n2026-10,수출전략,2026년 김제형통상닥터운영,90000000,41743780\n2026-10,수출전략,2026년 김제시통상마스터Youth운영,80000000,29928700\n2026-10,수출전략,2026년 전주시수출바우처지원사업,30000000,2500000\n2026-10,수출전략,2025년 완주군소공인맞춤형기업환경개선사업_이월,32200600,25500600\n2026-10,수출전략,2025년 찾아가는FTA서비스사업운영_이월,35834450,9334000\n2026-10,마케팅,2026년 전북생생장터운영,750000000,587826691\n2026-10,마케팅,2026년 전북상품오프라인마케팅지원사업,100000000,69209950\n2026-10,마케팅,2026년 중소기업온라인플랫폼판매지원사업,450000000,283144540\n2026-10,마케팅,2026년 수산물공동브랜드육성,50000000,33322006\n2026-10,마케팅,2026년 중소기업제품공공구매확대사업,40000000,28078000\n2026-10,마케팅,2026년 중소기업맞춤형입찰정보서비스운영,36000000,24424989\n2026-10,마케팅,2026년 남원시중소기업온라인플랫폼판매지원,130000000,75689080\n2026-10,마케팅,2026년 해외온라인마케팅지원,200000000,66599350\n2026-10,마케팅,2026년 농촌융복합산업통합마케팅지원사업,20000000,14149040\n2026-10,마케팅,\"2026년 우수상품온,오프라인판로개척지원\",200000000,170891550\n2026-10,마케팅,2026년 전북놀고선물받고연계지원사업,30000000,21022013\n2026-10,마케팅,2026년 로컬상품관입점지원,144000000,29581886\n2026-10,마케팅,2026년 농공상융합형중소기업전북생생장터전용판매관운영,20000000,13637012\n2026-10,마케팅,2026년 익산원예농협지원사업,10000000,838340\n2026-10,마케팅,2023년 고향사랑기부제-이월,384920,0\n2026-10,마케팅,2024년 고향사랑기부제-이월,120000,0\n2026-10,마케팅,2025년 고향사랑기부제운영_이월,349260,54400\n2026-10,마케팅,2025년 전북생생장터운영_이월,57951000,54049343\n2026-10,수출지원,2026년 수출기업활성화지원사업,1480000000,1356961756\n2026-10,수출지원,2026년 중국광저우수출입상품교역회수출컨소시엄,121835000,120842990\n2026-10,수출지원,2026년 지역혁신클러스터육성사업,500000000,328737642\n2026-10,수출지원,2026년 홍콩주얼리&젬월드전시회지원,32610000,28771063\n2026-10,수출지원,2026년 전주K-프리미엄소비재호주무역사절단운영,60000000,40000000\n2026-10,수출지원,2025년 국가혁신클러스터육성(비R&D)3차년도_이월,25594000,20254392\n2026-10,일자리취업,2026년 전북특별자치도일자리센터운영사업,900000000,650773529\n2026-10,일자리취업,2026년 기능우수인력도내중소기업취업지원,162000000,115490960\n2026-10,일자리취업,2026년 지역특화형비자사업,287250000,209179880\n2026-10,일자리취업,2026년 직업교육혁신지구사업,600000000,321685342\n2026-10,일자리취업,2026년 전북형청년친화기업육성사업,290000000,144714040\n2026-10,일자리취업,2026년 신중년유연근무형일자리지원사업,441600000,57804890\n2026-10,일자리취업,2026년 육아휴직대체인력근로자지원,166000000,153440200\n2026-10,일자리취업,2026년 초등학부모10시출근제도입중소기업지원,140000000,111246400\n2026-10,일자리취업,2025년 직업교육혁신지구사업_이월,141533000,139023000\n2026-10,일자리취업,2025년 청년나래일자리지원사업(이음플러스)_이월,277004341,141199430\n2026-10,일자리취업,2025년 청년친화친구기업지원사업_이월,200236840,128187180\n2026-10,소상공인지원,2026년 전북민생솔루션,500000000,340626396\n2026-10,소상공인지원,2026년 전북천년명가육성사업,230000000,163362400\n2026-10,소상공인지원,2026년 소상공인온라인판로지원사업,400000000,360642570\n2026-10,소상공인지원,2026년 폐업소상공인사업정리지원사업,100000000,61038280\n2026-10,소상공인지원,2026년 전북소상공인든든보험,850000000,629659960\n2026-10,소상공인지원,2026년 새출발재기지원사업,200000000,64111341\n2026-10,소상공인지원,2026년 로컬창업기업육성사업(로컬기업육성),1241290000,1088635917\n2026-10,소상공인지원,2026년 로컬창업기업육성사업(모두의창업),16700000,11750000\n2026-10,소상공인지원,2025년 1인자영업자사회보험료지원_이월,43000000,10731200\n2026-10,소상공인지원,2025년 소상공인온라인판로지원사업_이월,3800000,2500000\n2026-10,소상공인지원,2025년 전북민생솔루션_이월,5000000,3200000\n2026-10,소상공인육성,2026년 소상공인희망센터운영,600000000,428789664\n2026-10,소상공인육성,2026년 지역경제살리기도민운동사업,98000000,98000000\n2026-10,소상공인육성,2026년 순창장류소공인특화지원센터운영(11차년도),410000000,345768397\n2026-10,소상공인육성,2026년 중장년기술창업센터운영(국비),75000000,40755620\n2026-10,소상공인육성,2026년 중장년기술창업센터운영(도비),50000000,34900020\n2026-10,소상공인육성,2026년 로컬브랜드활용관광콘텐츠활성화사업,50000000,50000000\n2026-10,소상공인육성,2025년 순창장류소공인특화지원센터운영(10차)_이월,19692999,11608010\n2026-10,공동체정책,2026년 전북사회적경제혁신타운운영,1908994000,1074113030\n2026-10,공동체정책,2026년 사회적기업창업경영지원운영사업,1246360000,634235065\n2026-10,공동체정책,2026년 완주군사회적경제기본계획수립연구용역,20460000,5186600\n2026-10,공동체정책,2026년 지역생태계활성화전략사업(통합돌봄),942600000,511953260\n2026-10,공동체정책,2026년 지역생태계활성화전략사업(노동통합),628400000,302594670\n2026-10,공동체정책,2026년 사회적연대경제청년일경험시범사업,126368000,51259070\n2026-10,사회적경제육성,2026년 마을기업육성사업,492000000,371491999\n2026-10,인력양성,2026년 지역산업맞춤형인력양성사업,604000000,320570273\n2026-10,인력양성,2026년 산업구조변화대응등특화훈련,130000000,86841872\n2026-10,인력양성,2026년 전북형채용연계직무교육,60000000,0\n2026-10,일자리창출,2026년 지역산업맞춤형일자리창출지원사업,250000000,165089675\n2026-10,일자리창출,26년 농생명산업및새만금고용특구일자리생태계조성프젝트,400000000,223804280\n2026-10,일자리창출,2026년 도농상생형고용플랫폼조성프로젝트,4049000000,4049000000\n2026-10,일자리창출,2026년 기초이음프로젝트(바이오),60000000,20227760\n2026-10,일자리창출,2026년 기초이음프로젝트(관광),60000000,23308060";
+const SAMPLE_CSV = "기준월,팀명,사업명,예산액,누적집행액\n2026-11,미래전략,2026년 제7회지니포럼운영,350000000,248286300\n2026-11,미래전략,2026년 제3회전북포럼운영,200000000,200000000\n2026-11,미래전략,2026년 전북에너지생태계활성화지원사업,100000000,46677220\n2026-11,미래전략,2025년 전북대RISE바이오전자약물전달시스템개발_이월,8471900,8455040\n2026-11,미래전략,2026년 전북대RISE바이오전자약물전달시스템개발사업,30000000,4140470\n2026-11,스타트업이노베이션,2026년 전북시제품제작지원사업,200000000,184088790\n2026-11,스타트업이노베이션,2026년 K-바이오헬스연계협력지원사업,150000000,113133460\n2026-11,스타트업이노베이션,2026년 K-바이오헬스지역센터지원사업(국비),700000000,641913690\n2026-11,스타트업이노베이션,2026년 K-바이오헬스지역센터지원사업(도비),351000000,326262408\n2026-11,스타트업이노베이션,2026년 J-BioValley공간조성,50000000,44447000\n2026-11,기업성장,2026년 전북특별자치도돋움기업육성사업,2700000000,2541589990\n2026-11,기업성장,2026년 전북특별자치도도약기업육성사업,1700000000,1611188277\n2026-11,기업성장,2026년 소기업혁신역량강화사업,2400000000,2244436607\n2026-11,기업성장,2026년 농공단지입주기업경영활성화,400000000,392286300\n2026-11,기업성장,2026년 고창군기업ESG경영지원구축사업,10000000,9839900\n2026-11,자금지원,2026년 전북특별자치도중소기업육성자금운영,290000000,226129290\n2026-11,현장지원,2026년 전북특별자치도중소기업종합지원시스템운영,240000000,219549613\n2026-11,현장지원,2026년 중견기업네트워크구축지원,20000000,2438400\n2026-11,수출전략,2026년 전북특별자치도해외통상거점센터운영,585000000,541435748\n2026-11,수출전략,2026년 FTA통상진흥센터운영(국비),104500000,88110387\n2026-11,수출전략,2026년 FTA통상진흥센터운영(도비),700000000,453535840\n2026-11,수출전략,2026년 찾아가는FTA서비스사업운영,59600000,44244000\n2026-11,수출전략,2026년 해외사무소운영,488238000,487681195\n2026-11,수출전략,2026년 일본해외사무소운영,60900000,60899991\n2026-11,수출전략,2026년 OKFTA컨설팅지원,29000000,15350000\n2026-11,수출전략,2026년 전북특별자치도수출통합지원센터운영,650000000,497217560\n2026-11,수출전략,2026년 전주시통상닥터운영,50000000,43398000\n2026-11,수출전략,2026년 김제형통상닥터운영,90000000,61862030\n2026-11,수출전략,2026년 김제시통상마스터Youth운영,80000000,34212100\n2026-11,수출전략,2026년 전주시수출바우처지원사업,30000000,7490122\n2026-11,수출전략,2025년 완주군소공인맞춤형기업환경개선사업_이월,32200600,25500600\n2026-11,수출전략,2025년 찾아가는FTA서비스사업운영_이월,35834450,9334000\n2026-11,마케팅,2026년 전북생생장터운영,750000000,669841624\n2026-11,마케팅,2026년 전북상품오프라인마케팅지원사업,100000000,87918350\n2026-11,마케팅,2026년 중소기업온라인플랫폼판매지원사업,450000000,367230050\n2026-11,마케팅,2026년 수산물공동브랜드육성,50000000,49408651\n2026-11,마케팅,2026년 중소기업제품공공구매확대사업,40000000,28117500\n2026-11,마케팅,2026년 중소기업맞춤형입찰정보서비스운영,36000000,24424989\n2026-11,마케팅,2026년 남원시중소기업온라인플랫폼판매지원,130000000,101979580\n2026-11,마케팅,2026년 해외온라인마케팅지원,200000000,80721150\n2026-11,마케팅,2026년 농촌융복합산업통합마케팅지원사업,20000000,19914080\n2026-11,마케팅,\"2026년 우수상품온,오프라인판로개척지원\",200000000,176377830\n2026-11,마케팅,2026년 전북놀고선물받고연계지원사업,30000000,27171800\n2026-11,마케팅,2026년 로컬상품관입점지원,144000000,29581886\n2026-11,마케팅,2026년 농공상융합형중소기업전북생생장터전용판매관운영,20000000,17758787\n2026-11,마케팅,2026년 익산원예농협지원사업,10000000,838340\n2026-11,마케팅,2023년 고향사랑기부제-이월,384920,0\n2026-11,마케팅,2024년 고향사랑기부제-이월,120000,0\n2026-11,마케팅,2025년 고향사랑기부제운영_이월,349260,54400\n2026-11,마케팅,2025년 전북생생장터운영_이월,57951000,57891743\n2026-11,수출지원,2026년 수출기업활성화지원사업,1480000000,1421716514\n2026-11,수출지원,2026년 중국광저우수출입상품교역회수출컨소시엄,121835000,121832990\n2026-11,수출지원,2026년 지역혁신클러스터육성사업,500000000,367115399\n2026-11,수출지원,2026년 홍콩주얼리&젬월드전시회지원,32610000,30381399\n2026-11,수출지원,2026년 전주K-프리미엄소비재호주무역사절단운영,60000000,55027820\n2026-11,수출지원,2025년 국가혁신클러스터육성(비R&D)3차년도_이월,25594000,20254392\n2026-11,일자리취업,2026년 전북특별자치도일자리센터운영사업,900000000,713654574\n2026-11,일자리취업,2026년 기능우수인력도내중소기업취업지원,162000000,128657960\n2026-11,일자리취업,2026년 지역특화형비자사업,287250000,234529820\n2026-11,일자리취업,2026년 직업교육혁신지구사업,600000000,341749582\n2026-11,일자리취업,2026년 전북형청년친화기업육성사업,290000000,254112940\n2026-11,일자리취업,2026년 신중년유연근무형일자리지원사업,441600000,75788010\n2026-11,일자리취업,2026년 육아휴직대체인력근로자지원,166000000,153860200\n2026-11,일자리취업,2026년 초등학부모10시출근제도입중소기업지원,140000000,125896400\n2026-11,일자리취업,2025년 직업교육혁신지구사업_이월,141533000,139023000\n2026-11,일자리취업,2025년 청년나래일자리지원사업(이음플러스)_이월,277004341,145287340\n2026-11,일자리취업,2025년 청년친화친구기업지원사업_이월,200236840,132147740\n2026-11,소상공인지원,2026년 전북민생솔루션,500000000,381511716\n2026-11,소상공인지원,2026년 전북천년명가육성사업,230000000,206900000\n2026-11,소상공인지원,2026년 소상공인온라인판로지원사업,400000000,371217010\n2026-11,소상공인지원,2026년 폐업소상공인사업정리지원사업,100000000,78943780\n2026-11,소상공인지원,2026년 전북소상공인든든보험,850000000,643447810\n2026-11,소상공인지원,2026년 새출발재기지원사업,200000000,103819888\n2026-11,소상공인지원,2026년 로컬창업기업육성사업(로컬기업육성),1241290000,1160396077\n2026-11,소상공인지원,2026년 로컬창업기업육성사업(모두의창업),16700000,11750000\n2026-11,소상공인지원,2026년 전북로컬창업타운조성사업,750000000,0\n2026-11,소상공인지원,2025년 1인자영업자사회보험료지원_이월,43000000,10731200\n2026-11,소상공인지원,2025년 소상공인온라인판로지원사업_이월,3800000,2500000\n2026-11,소상공인지원,2025년 전북민생솔루션_이월,5000000,3200000\n2026-11,소상공인육성,2026년 소상공인희망센터운영,600000000,487347986\n2026-11,소상공인육성,2026년 지역경제살리기도민운동사업,98000000,98000000\n2026-11,소상공인육성,2026년 순창장류소공인특화지원센터운영(11차년도),410000000,367412427\n2026-11,소상공인육성,2026년 중장년기술창업센터운영(국비),75000000,56531600\n2026-11,소상공인육성,2026년 중장년기술창업센터운영(도비),50000000,43356970\n2026-11,소상공인육성,2026년 로컬브랜드활용관광콘텐츠활성화사업,50000000,50000000\n2026-11,소상공인육성,2025년 순창장류소공인특화지원센터운영(10차)_이월,19692999,11608010\n2026-11,공동체정책,2026년 전북사회적경제혁신타운운영,1908994000,1212657750\n2026-11,공동체정책,2026년 사회적기업창업경영지원운영사업,1246360000,827055250\n2026-11,공동체정책,2026년 완주군사회적경제기본계획수립연구용역,20460000,5406600\n2026-11,공동체정책,2026년 지역생태계활성화전략사업(통합돌봄),942600000,790979520\n2026-11,공동체정책,2026년 지역생태계활성화전략사업(노동통합),628400000,367501770\n2026-11,공동체정책,2026년 사회적연대경제청년일경험시범사업,126368000,69307610\n2026-11,사회적경제육성,2026년 마을기업육성사업,492000000,413717189\n2026-11,인력양성,2026년 지역산업맞춤형인력양성사업,604000000,365795513\n2026-11,인력양성,2026년 산업구조변화대응등특화훈련,130000000,98600162\n2026-11,인력양성,2026년 전북형채용연계직무교육,60000000,54800000\n2026-11,일자리창출,2026년 지역산업맞춤형일자리창출지원사업,250000000,179318755\n2026-11,일자리창출,26년 농생명산업및새만금고용특구일자리생태계조성프젝트,400000000,234925890\n2026-11,일자리창출,2026년 도농상생형고용플랫폼조성프로젝트,4049000000,4049000000\n2026-11,일자리창출,2026년 기초이음프로젝트(바이오),60000000,21577760\n2026-11,일자리창출,2026년 기초이음프로젝트(관광),60000000,24613060";
 const SAMPLE_SETTINGS_CSV = "구분,항목,값\nSTATUS,우수기준,92\nSTATUS,보통기준,75\nTEAM_ORDER,1,미래전략\nTEAM_ORDER,2,스타트업이노베이션\nTEAM_ORDER,3,기업성장\nTEAM_ORDER,4,자금지원\nTEAM_ORDER,5,현장지원\nTEAM_ORDER,6,수출전략\nTEAM_ORDER,7,마케팅\nTEAM_ORDER,8,수출지원\nTEAM_ORDER,9,일자리취업\nTEAM_ORDER,10,소상공인지원\nTEAM_ORDER,11,소상공인육성\nTEAM_ORDER,12,공동체정책\nTEAM_ORDER,13,사회적경제육성\nTEAM_ORDER,14,인력양성\nTEAM_ORDER,15,일자리창출\nTEAM_ORDER,16,경영관리";
 
 let rows = [];
